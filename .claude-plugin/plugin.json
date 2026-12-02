@@ -9,6 +9,7 @@
   },
   "homepage": "https://geo.getplinio.com/claude/",
   "repository": "https://github.com/dwehrmann/plinio-geo-claude-plugin",
+  "privacyPolicyUrl": "https://geo.getplinio.com/datenschutz.html#konnektor",
   "license": "MIT",
   "keywords": [
     "seo",
