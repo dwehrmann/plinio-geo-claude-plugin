@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plinio-geo": {
+      "type": "http",
+      "url": "https://geo-api.plinio.app/mcp"
+    }
+  }
+}

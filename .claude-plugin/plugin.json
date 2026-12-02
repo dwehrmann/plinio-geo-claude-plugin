@@ -1,0 +1,22 @@
+{
+  "name": "plinio-geo",
+  "displayName": "plinio GEO",
+  "version": "1.0.0",
+  "description": "Order and review SEO and GEO blog articles for your practice, law firm or business website with your plinio GEO account, right from the conversation.",
+  "author": {
+    "name": "Bureau Wehrmann",
+    "url": "https://geo.getplinio.com"
+  },
+  "homepage": "https://geo.getplinio.com/claude/",
+  "repository": "https://github.com/bureau-wehrmann/plinio-geo-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "geo",
+    "blog",
+    "content marketing",
+    "articles",
+    "website",
+    "ai search"
+  ]
+}
