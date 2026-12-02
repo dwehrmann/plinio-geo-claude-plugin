@@ -8,7 +8,7 @@
     "url": "https://geo.getplinio.com"
   },
   "homepage": "https://geo.getplinio.com/claude/",
-  "repository": "https://github.com/bureau-wehrmann/plinio-geo-claude-plugin",
+  "repository": "https://github.com/dwehrmann/plinio-geo-claude-plugin",
   "license": "MIT",
   "keywords": [
     "seo",
